@@ -285,6 +285,9 @@ export const plugin = new PanelPlugin<SimpleOptions>(SimplePanel).setPanelOption
     .addTextInput({
       path: 'color_bar_str',
       name: 'Color Bar String',
+      description:
+        'Enter palette|mode|scale|min|max|sections. Use C (continuous) or D (discrete) for mode and ' +
+        'Linear or Log for scale. To use ERDDAP defaults, leave values blank and keep the | separators.',
       defaultValue: 'Rainbow|C|Linear|0|30|',
     })
     .addNumberInput({
